@@ -3,8 +3,8 @@ title: "Air India's Customer-Experience Turnaround: What the CEO's 'Meaningful P
 description: "Air India says its customer experience has improved meaningfully but remains unfinished. Here is what the satisfaction scores, on-time numbers, fleet retrofit and widening losses show — what is confirmed, what is reported, and what is still a company claim."
 vertical: technology
 subcategory: "Airline Operations"
-tags: ["Air India", "Campbell Wilson", "airline turnaround", "customer experience", "Net Promoter Score", "fleet retrofit", "Tata Group", "aviation"]
-heroImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&h=900&fit=crop&crop=entropy&q=80&auto=format"
+tags: ["Air India", "Tewolde Gebremariam", "Campbell Wilson", "airline turnaround", "customer experience", "Net Promoter Score", "fleet retrofit", "Tata Group", "aviation"]
+heroImage: "/images/air-india-wing-hero.jpg"
 heroAlt: "An airliner wing over clouds at altitude (file photo, not an Air India aircraft)"
 publishDate: 2027-01-02
 author: "Suraj Ghorpade"
@@ -21,11 +21,15 @@ sourceLinks:
   - "https://www.airindia.com/in/en/newsroom/press-release/air-india-ranks-among-the-world-s-top-5-most-on-time-global-airlines.html"
   - "https://www.outlookbusiness.com/corporate/air-india-plans-over-100-new-planes-amid-rising-costs-and-flight-disruptions"
   - "https://www.ibtimes.co.in/air-indias-turnaround-high-ambition-higher-losses-901634"
+  - "https://www.airindia.com/in/en/newsroom/press-release/air-india-appoints-tewolde-gebremariam-as-chief-executive-officer-and-managing-director.html"
+  - "https://www.forbesindia.com/article/news/tewolde-gebremariam-takes-charge-as-air-indias-new-ceo/2997910/1"
+  - "https://www.business-standard.com/industry/aviation/meet-tewolde-gebremariam-air-india-s-ceo-pick-to-succeed-campbell-wilson-126080600441_1.html"
+  - "https://www.nationalheraldindia.com/business/air-india-air-india-express-post-combined-fy26-loss-of-rs-22238-crore"
 ---
 
 **In short:** Air India's chief executive has described the airline's customer experience as meaningfully improved but still short of where it needs to be, according to coverage in *The Hindu*. The supporting numbers that airline and press sources have put out tell the same two-sided story: satisfaction scores that have climbed from deeply negative to positive, on-time performance that now ranks among the world's better large carriers, a cabin-retrofit programme running behind its own timeline, and losses that widened rather than narrowed in the last reported financial year. This post pulls those threads together, marks which figures are confirmed and which are company claims, and explains why "meaningful progress, still much to accomplish" is a fair reading rather than a slogan.
 
-**A note on method.** I could not open the specific *The Hindu* report the headline comes from — the site refused the fetch, so I have not quoted its exact wording or figures. Everything below is built from other coverage of Air India's transformation and from the airline's own releases, each attributed where it matters. Where sources disagree, I show the disagreement instead of picking one number. One unresolved point up front: a small number of secondary sources state that Campbell Wilson stepped down as CEO during 2026. I could not confirm that against a primary source, and the report that prompted this post attributes the remarks to Air India's CEO in the present tense. I flag the discrepancy and do not resolve it here.
+**A note on method.** I could not open the specific *The Hindu* report the headline comes from — the site refused the fetch, so I have not quoted its exact wording or figures. Everything below is built from other coverage of Air India's transformation and from the airline's own releases, each attributed where it matters. Where sources disagree, I show the disagreement instead of picking one number. One point on attribution up front: Air India's CEO changed hands during 2026. **Tewolde Gebremariam**, formerly of Ethiopian Airlines, became CEO and managing director in 2026, succeeding **Campbell Wilson**, who resigned in April 2026 and left at the end of September. The recent "meaningful progress, still much to accomplish" remark is therefore the current CEO's, i.e. Gebremariam's; the dated satisfaction figures further down come from an earlier townhall held by Wilson while he was still in the job, and I attribute each to the right person.
 
 ## Key takeaways
 
@@ -52,10 +56,10 @@ Different parts of this story carry different weight. This section sorts them, a
 - FY26 net loss figures (see the financials section), which differ by source and by which corporate entity they cover.
 
 **Inferred, not stated by anyone**
-- That the satisfaction gains are caused mainly by the retrofit and service changes rather than by the reduced schedule or easier comparisons. The CEO himself, as reported, declined to claim all of the improvement.
+- That the satisfaction gains are caused mainly by the retrofit and service changes rather than by the reduced schedule or easier comparisons. Wilson himself, in the townhall remarks, declined to claim all of the improvement.
 
-**Contested / unconfirmed**
-- Whether Campbell Wilson remained CEO through the period this report covers. Secondary sources conflict; I found no primary confirmation either way.
+**Leadership (confirmed across multiple outlets)**
+- Tewolde Gebremariam became CEO and managing director in 2026, succeeding Campbell Wilson, who resigned in April 2026 and stepped down at the end of September (Air India release; Forbes India; Business Standard).
 
 ## The context: what "transformation" refers to
 
@@ -103,7 +107,7 @@ If operations are the fixed part, the cabin retrofit is the unfinished part — 
 - Management has publicly called 2026 the "year of visible change," driven by the wide-body upgrade programme (Tribune).
 - As of late-2025 reporting, only a small number of the legacy Boeing 787-8 fleet had returned to service with fully refreshed interiors, with more in upgrade lines in the United States (Business Today).
 - The larger Boeing 777 retrofit, including new seats, was set to begin around the end of 2026 (Business Today).
-- The CEO has publicly expressed frustration at the pace, and a global shortage of premium-cabin seats is the repeatedly cited cause of the delays (Aviation Week).
+- The airline's leadership (then under Wilson) publicly expressed frustration at the pace, and a global shortage of premium-cabin seats is the repeatedly cited cause of the delays (Aviation Week).
 
 This is the crux of "still much to accomplish." A customer flying a refitted 787 gets one airline; a customer on an un-retrofitted widebody gets something close to the old one. Until most of the fleet is converted, the experience is inconsistent by aircraft — which is exactly what the −31 vs. +43 retrofit NPS split shows. The seat-supply bottleneck is largely outside the airline's control, which is why even an improving carrier can't simply will the timeline forward.
 
@@ -111,19 +115,19 @@ This is the crux of "still much to accomplish." A customer flying a refitted 787
 
 Satisfaction and punctuality improved; the accounts did not, at least in the last reported year.
 
-| Figure | Amount | Caveat |
-|---|---|---|
-| Reported FY26 net loss (widely cited) | ~₹22,238 crore | Up from ~₹10,859 crore the prior year, per the same source |
-| Alternative FY26 loss-after-tax figure | ~₹15,367.75 crore | Different scope/entity |
-| Air India Express loss (same period) | ~₹6,767.29 crore | Separate subsidiary |
+| Figure | Amount (FY26, year to March 2026) | Prior year | Scope |
+|---|---|---|---|
+| Consolidated net loss | ~₹22,238 crore | ~₹10,859 crore | Air India **and** Air India Express combined |
+| Standalone net loss | ~₹15,368 crore | ~₹3,976 crore | Air India alone |
+| Air India Express net loss | ~₹6,767 crore | — | Low-cost subsidiary |
 
-The figures differ because they cover different corporate entities and scopes (the main airline, the merged operation, and the low-cost subsidiary), so don't treat them as one number — check which entity a given figure refers to before quoting it. What's consistent across sources is direction: losses widened, driven by the cost of the transformation itself (aircraft, retrofits, hiring and training) plus external pressures. The airline has hiked fuel surcharges citing fuel costs and geopolitical risk, deferred annual increments under cost pressure, and — per the CEO — ruled out layoffs while doing so (Tribune, Outlook Business).
+These are not competing figures — they nest. The standalone Air India loss (~₹15,368 crore) plus the Air India Express loss (~₹6,767 crore) is roughly the consolidated ~₹22,238 crore headline. Whichever way you cut it, the loss more than doubled year on year, driven by the cost of the transformation itself (aircraft, retrofits, hiring and training) plus external pressures the airline has cited — supply-chain constraints, West Asia airspace disruption and elevated fuel prices. The airline has hiked fuel surcharges, deferred annual increments under cost pressure, and — per reporting of a Wilson-era townhall — ruled out layoffs while doing so (National Herald, Business Today, Tribune, Outlook Business). (Separately, Singapore Airlines' own annual report, which holds a stake in Air India, disclosed a larger group loss figure on an internal-records basis; I've used Air India's own reported numbers here.)
 
-That combination is the honest backdrop to the CEO's comment. You don't describe a job as unfinished from a position of comfort; you do it while spending heavily and still losing money, betting that the experience gains eventually show up in the revenue line.
+That is the honest backdrop to the CEO's comment. You don't describe a job as unfinished from a position of comfort; you do it while spending heavily and still losing money, betting that the experience gains eventually show up in the revenue line.
 
-## A note on the leadership question
+## A note on leadership
 
-Because it affects how you read the quote: a few secondary sources (including a Wikipedia entry and one IBTimes piece) state that Campbell Wilson stepped down as CEO at some point in 2026 amid mounting losses, with a successor named. I could not corroborate this against a primary source or an airline statement, and the report behind this post presents Air India's CEO making these remarks in the present tense. The two can't both be cleanly true without more information — either the remarks predate a change, or the "stepped down" reports are wrong or garbled. I'm flagging it rather than asserting either version. If you're citing this post, attribute the remarks to "Air India's CEO" as the reporting does, and treat any specific name with that caveat in mind.
+This matters for reading the quote. Air India's chief executive changed during 2026: **Campbell Wilson** resigned in April 2026 and left at the end of September, and **Tewolde Gebremariam** — who led Ethiopian Airlines Group for more than a decade — was appointed CEO and managing director to succeed him (Air India release, Forbes India, Business Standard). So the recent "meaningful progress, still much to accomplish" remark is the current CEO Gebremariam's, while the dated satisfaction figures in the table above come from Wilson's earlier townhall and are attributed to him throughout. I could not open the originating *The Hindu* report to confirm the exact speaker of the headline remark, but given the handover timeline it is the current CEO's.
 
 ## Analysis
 
@@ -147,7 +151,7 @@ This section is my reading, not reporting.
 
 - The pace of the Boeing 787 and 777 retrofits, and whether the premium-seat supply bottleneck eases.
 - Whether the next financial year shows losses narrowing, which is the real test of the strategy.
-- Clarification of the airline's leadership, given the conflicting reports.
+- How the new CEO, Tewolde Gebremariam, sets priorities differently from Wilson — especially on cost versus customer-experience spend.
 - Whether satisfaction scores hold above zero consistently, rather than peaking and dipping month to month.
 
 *Image: airliner wing at altitude, file photo via Unsplash (Unsplash License). Not an Air India aircraft. Figures are drawn from news coverage and Air India's own releases; some are company claims rather than independently audited, and several vary by source — they are marked accordingly in the text.*
