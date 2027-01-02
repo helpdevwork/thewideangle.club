@@ -4,8 +4,8 @@ description: "All through 2026 India rotated, dropped and recalled players as a 
 vertical: sports
 subcategory: "Cricket"
 tags: ["India cricket", "ODI World Cup 2027", "Virat Kohli", "Rohit Sharma", "Shubman Gill", "Gautam Gambhir", "squad selection", "ODI"]
-heroImage: "/images/india-cricket-stadium-hero.jpg"
-heroAlt: "A packed Indian cricket stadium in daylight, crowd in blue, a limited-overs match in progress (file photo, not a specific India match)"
+heroImage: "/images/cricket-floodlit-stadium-hero.jpg"
+heroAlt: "A floodlit cricket stadium at dusk with packed stands during a match (file photo, not a specific India match)"
 publishDate: 2027-01-02
 author: "Suraj Ghorpade"
 published: true
@@ -132,4 +132,4 @@ This section is a reading of the evidence, not reporting.
 - Selection plan and fringe churn: [WOL](https://www.wol.com/2026/12/05/indias-selection-merry-go-round-what-exactly-is-the-plan-before-the-2027-odi-world-cup/).
 - Dressing-room reporting and Gambhir's response: [Yahoo Sports](https://sports.yahoo.com/articles/inside-indias-odi-dressing-room-083800572.html), [Business Standard](https://www.business-standard.com/cricket/news/india-dressing-room-scenes-rohit-cracks-joke-gambhir-gill-share-laughter-125101900173_1.html), [CricTracker](https://www.crictracker.com/cricket-news/caught-in-the-crossfire-shubman-gill-faces-fallout-of-gautam-gambhirs-rift-with-senior-stars-9353/), [CricketCountry](https://www.cricketcountry.com/photos/we-need-them-shubman-gill-on-odi-captaincy-says-he-learns-calmness-from-rohit-sharma-1297102/).
 
-*Image: a packed Indian cricket stadium on a match day, file photo via Unsplash (Unsplash License). Not a specific India match. Results and selection details are drawn from news coverage and may vary by source; where they conflict, the text says so.*
+*Image: a floodlit cricket stadium at dusk, file photo via Unsplash (Unsplash License). Not a specific India match. Results and selection details are drawn from news coverage and may vary by source; where they conflict, the text says so.*
